@@ -1,0 +1,12 @@
+# Python / Virtual Envs
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Large files or generated charts (optional)
+report_evaluation_charts.png
